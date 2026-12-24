@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta name="theme-color" content="#eaf3fc" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="SMC 식단" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="icon" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <title>제휴 할인 · SMC 주간 식단</title>
+  <script>
+    (function () {
+      var pref = null;
+      try { pref = localStorage.getItem("theme"); } catch (e) {}
+      var dark = pref ? pref === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+    })();
+  </script>
+  <style>
+    :root {
+      --bg: #eaf3fc;
+      --paper: #f6faff;
+      --card: #ffffff;
+      --ink: #1b2a4a;
+      --muted: #5f6f8c;
+      --line: #d3e2f3;
+      --accent: #2f5fc4;
+      --green: #2c7a6c;
+      --blue: #4f6a9a;
+      --header: rgba(234, 243, 252, 0.93);
+      --on-ink: #ffffff;
+      --sel: #4c8be0;
+      --on-sel: #ffffff;
+      --open: #1f6b3a;
+      --open-bg: #dcefe1;
+      --next: #1d5fa8;
+      --next-bg: #dcebfb;
+      --event: #1d4fd8;
+      --event-bg: #e6edff;
+      --event-line: #b9caf7;
+      color-scheme: light;
+    }
+    :root[data-theme="dark"] {
+      --bg: #0d0d0f;
+      --paper: #161618;
+      --card: #1d1d20;
+      --ink: #ececee;
+      --muted: #9a9aa2;
+      --line: #2e2e33;
+      --accent: #8cb8f5;
+      --green: #8fd3c3;
+      --blue: #aab9d6;
+      --header: rgba(13, 13, 15, 0.93);
+      --on-ink: #0d0d0f;
+      --sel: #6fa3ec;
+      --on-sel: #0d0d0f;
+      --open: #9ee0b1;
+      --open-bg: #1a2e22;
+      --next: #9cc6ff;
+      --next-bg: #1a2638;
+      --event: #9db8ff;
+      --event-bg: #151d33;
+      --event-line: #2c3c66;
+      color-scheme: dark;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: var(--bg); color: var(--ink);
+      font-family: "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif; line-height: 1.5; }
+    main { max-width: 640px; margin: 0 auto; padding: 20px 16px 48px; }
+    .back { color: var(--accent); text-decoration: none; font-size: 14px; }
+    h1 { font-size: 22px; margin: 12px 0 16px; }
+    .deal { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; margin-bottom: 16px; }
+    .deal h2 { font-size: 18px; margin: 0; }
+    .headline { color: var(--accent); font-weight: 700; margin: 2px 0 12px; }
+    .state { display: inline-block; font-size: 12px; font-weight: 700; margin: 0 0 8px; padding: 2px 8px;
+      border-radius: 999px; color: var(--open); background: var(--open-bg); }
+    .state.soon { color: var(--next); background: var(--next-bg); }
+    dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; margin: 0 0 10px; font-size: 14px; }
+    dt { color: var(--muted); white-space: nowrap; }
+    dd { margin: 0; }
+    ul { margin: 0 0 12px; padding-left: 18px; color: var(--muted); font-size: 13px; }
+    img { display: block; width: 100%; height: auto; border-radius: 10px; }
+    .none { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="./">‹ 식단으로</a>
+    <h1>제휴 할인</h1>
+<article class="deal" data-from="2026-12-25" data-until="2027-02-14"><p class="state"></p><h2>언더아머 임직원 제휴 할인</h2><p class="headline">ALL ITEMS 50% 할인</p><dl><dt>대상</dt><dd>삼성서울병원 임직원 및 가족, 지인</dd><dt>기간</dt><dd>2026.12.25 (금) – 2027.02.14 (일)</dd><dt>구입 방법</dt><dd>사원증 또는 명함 지참 후 매장 방문 (캡처본 사용 가능)</dd><dt>매장</dt><dd>언더아머 서울점 · 스타필드 코엑스</dd><dt>지하철</dt><dd>2호선 삼성역 5·6번 출구 / 9호선 봉은사역 7번 출구 → 코엑스몰 방향 지하도</dd><dt>주차</dt><dd>동문 주차장 B2 52기둥 / B3 블루 9번 입구 / B4 블루 14번 입구 근처</dd></dl><ul><li>일부 품목 제외 · 중복 할인 불가</li><li>코엑스점은 2027.2.14 영업 종료 예정</li></ul><a href="deals/underarmour-coex.jpg"><img src="deals/underarmour-coex.jpg" alt="언더아머 임직원 제휴 할인 포스터" loading="lazy" /></a></article>
+    <p class="none" hidden>지금 진행 중인 제휴 할인이 없습니다.</p>
+  </main>
+  <script>
+    const iso = d => [d.getFullYear(), String(d.getMonth() + 1).padStart(2, "0"), String(d.getDate()).padStart(2, "0")].join("-");
+    const today = iso(new Date());
+    let shown = 0;
+    document.querySelectorAll(".deal").forEach(el => {
+      if (el.dataset.until < today) { el.remove(); return; }
+      shown++;
+      const st = el.querySelector(".state");
+      const [, m, d] = el.dataset.from.split("-").map(Number);
+      const [, um, ud] = el.dataset.until.split("-").map(Number);
+      if (el.dataset.from > today) { st.textContent = m + "/" + d + "부터"; st.classList.add("soon"); }
+      else st.textContent = "진행 중 · " + um + "/" + ud + "까지";
+    });
+    document.querySelector(".none").hidden = shown > 0;
+  </script>
+</body>
+</html>
