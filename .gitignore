@@ -7,3 +7,4 @@
 character/
 _scratch/
 __pycache__/
+!deals/*
